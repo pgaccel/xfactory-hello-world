@@ -1,6 +1,6 @@
 # Static Info Page
 
-A single page showing fixed informational content: a title, a short intro and a few labelled sections. No data, no saving, no sign-in.
+Several fixed informational pages (About, Guide, Policies). Each page shows a title, a short intro and a few labelled sections. A switcher fixed at the bottom of the screen moves between the pages. No data, no saving, no sign-in.
 
 ## Run locally
 
@@ -14,4 +14,4 @@ Open http://localhost:3000. The light/dark toggle is in the header.
 
 ## Configuration
 
-None. The placeholder text lives in `src/app/page.tsx`; replace it with the real wording.
+None. The page content lives in `src/lib/info-pages.ts`; replace the placeholder wording there.

@@ -59,7 +59,38 @@ body {
 .page {
   max-width: 760px;
   margin: 0 auto;
-  padding: 40px 24px;
+  padding: 40px 24px 96px;
+}
+
+.switcher {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.switch-btn {
+  height: 32px;
+  padding: 0 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+}
+
+.switch-btn.active {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+  font-weight: 600;
 }
 
 .page h1 { font-size: 18px; line-height: 28px; font-weight: 600; margin: 0 0 8px; }
