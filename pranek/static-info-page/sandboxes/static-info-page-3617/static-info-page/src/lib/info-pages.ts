@@ -14,7 +14,7 @@ export const infoPages: InfoPage[] = [
     id: "about",
     title: "About",
     heading: "About this site",
-    intro: "A short introduction goes here. This is placeholder content until the real wording is provided.",
+    intro: "Welcome to this site.",
     sections: [
       { title: "About this page", body: "Placeholder text. Replace with the real description of this page." },
       { title: "Key details", body: "Placeholder text. Replace with the key facts you want to show." },
