@@ -25,7 +25,7 @@ export const infoPages: InfoPage[] = [
     id: "guide",
     title: "Guide",
     heading: "How to use this site",
-    intro: "Placeholder introduction for the guide page.",
+    intro: "Read this first.",
     sections: [
       { title: "Getting started", body: "Placeholder text. Replace with the first steps." },
       { title: "Good to know", body: "Placeholder text. Replace with useful notes." },
