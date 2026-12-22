@@ -8,7 +8,7 @@ export default function InfoSwitcher() {
   return (
     <>
       <main className="page">
-        <h1>{current.title}</h1>
+        <h1>{current.heading ?? current.title}</h1>
         <p className="intro">{current.intro}</p>
         {current.sections.map((s) => (
           <section className="card" key={s.title}>

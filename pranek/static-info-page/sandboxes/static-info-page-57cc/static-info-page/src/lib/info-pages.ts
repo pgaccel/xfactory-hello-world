@@ -3,6 +3,7 @@ export type InfoSection = { title: string; body: string };
 export type InfoPage = {
   id: string;
   title: string;
+  heading?: string;
   intro: string;
   sections: InfoSection[];
 };
@@ -12,6 +13,7 @@ export const infoPages: InfoPage[] = [
   {
     id: "about",
     title: "About",
+    heading: "About this site",
     intro: "A short introduction goes here. This is placeholder content until the real wording is provided.",
     sections: [
       { title: "About this page", body: "Placeholder text. Replace with the real description of this page." },
@@ -22,6 +24,7 @@ export const infoPages: InfoPage[] = [
   {
     id: "guide",
     title: "Guide",
+    heading: "How to use this site",
     intro: "Placeholder introduction for the guide page.",
     sections: [
       { title: "Getting started", body: "Placeholder text. Replace with the first steps." },
